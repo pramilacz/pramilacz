@@ -1,62 +1,50 @@
+<!-- Animated Wave Header -->
 <div align="center">
-
-# Hi there, I'm Pramila Chamuditha 👋
-
-### Software Engineering Undergraduate • Full-Stack & Backend Builder • ML & Geospatial Explorer
-
-[![GitHub](https://img.shields.io/badge/GitHub-pramilacz-181717?style=for-the-badge&logo=github)](https://github.com/pramilacz)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/your-profile)
-[![Microsoft Learn Student Ambassadors](https://img.shields.io/badge/MLSA-Community%20Influencer-5E5VS?style=for-the-badge&logo=microsoft)](https://mvp.microsoft.com/studentambassadors)
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:06b6d4&height=210&section=header&text=Pramila%20Chamuditha&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Undergraduate%20%E2%80%A2%20Full-Stack%20%26%20AI%20Builder&descAlignY=62&descSize=16" alt="Header" />
 </div>
 
----
-
-### 🚀 About Me
-
-- 🎓 Pursuing an undergraduate degree in **Software Engineering** at **SLTC Research University**.
-- 🛠️ Building practical full-stack applications, backend APIs, data-driven tools, and location-aware systems.
-- 🌱 Exploring **Applied AI / Machine Learning**, **geospatial querying**, clean UI/UX, and reliable software testing practices.
-- 🤝 Active in the **Microsoft Learn Student Ambassadors** ecosystem (Community Influencer track) and **Microsoft Applied Skills**.
-
----
-
-### 🧰 Tech Stack & Tools
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Frontend & UI** | `React` `TypeScript` `JavaScript` `HTML5` `CSS3` (Media & Container Queries) `jQuery` `UI/UX` |
-| **Backend & APIs** | `Python` `FastAPI` `Java` `PHP` `.NET` `REST APIs` |
-| **Databases & Geo** | `MySQL` `PostgreSQL` `PostGIS` `Haversine Spatial Logic` |
-| **AI & Data** | `Machine Learning` `Neural Networks` `Model Evaluation` |
-| **Workflow & Tooling** | `Git` `GitHub` `VS Code` `Software Testing & QA` `Linux / Local Dev` |
-
----
-
-### 📌 Featured Projects
-
-- **EduGuard** — Academic risk detection system powered by **Python**, **FastAPI**, and **machine learning models** to surface early student performance signals.  
-  `[Repo Link]` • `[Demo / Notes]`
-- **Geofencing Attendance System** — Location-verified attendance workflow using **Haversine distance calculations** and **PostGIS spatial queries** to validate task-site proximity.  
-  `[Repo Link]` • `[Architecture Notes]`
-- **VaultX** — Full-stack gaming storefront built to practice end-to-end catalog flows, state management, and responsive interfaces.  
-  `[Repo Link]` • `[Live Preview]`
-
----
-
-### 📊 GitHub Analytics
-
+<!-- Animated Typing Subheader -->
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=pramilacz&show_icons=true&theme=tokyonight&hide_border=true" alt="pramilacz GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pramilacz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-
+  <a href="https://github.com/pramilacz">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Full-Stack+%26+Backend+Software+Engineer;Building+with+React%2C+TypeScript%2C+Python+%26+FastAPI;Exploring+Applied+ML+%26+Geospatial+Systems+(PostGIS);Microsoft+Learn+Student+Ambassadors+%E2%80%A2+SLTC" alt="Typing SVG" />
+  </a>
 </div>
 
-> *Tip: Once your public repositories and recent commits are pushed to `pramilacz`, the stats cards above will automatically populate.*
+<br/>
 
----
+<!-- Social & Status Badges -->
+<div align="center">
+  <a href="https://github.com/pramilacz">
+    <img src="https://img.shields.io/badge/GitHub-pramilacz-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/your-linkedin-handle">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://mvp.microsoft.com/studentambassadors">
+    <img src="https://img.shields.io/badge/MLSA-Community%20Influencer-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="MLSA" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=pramilacz&label=PROFILE%20VIEWS&color=06b6d4&style=for-the-badge" alt="Profile Views" />
+</div>
 
-### 📫 Let's Connect
+<br/>
 
-Open to **Software Engineering**, **Full-Stack**, **Backend**, **QA**, and **technical collaboration** opportunities. Reach out via GitHub issues/discussions or connect on LinkedIn.
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+### ⚡ System Profile
+
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Pramila Chamuditha"
+        self.education = "BSc in Software Engineering @ SLTC Research University"
+        self.community = ["Microsoft Learn Student Ambassadors (Community Influencer)", "Microsoft Applied Skills"]
+        self.focus = [
+            "Full-Stack Web Engineering",
+            "Backend APIs & Spatial Databases",
+            "Applied Machine Learning",
+            "Software Testing & Quality Assurance"
+        ]
+        self.currently_building = "Geofencing Attendance Verification System (PostGIS + Haversine)"
+
+    def status(self):
+        return "Open to Software Engineering, Full-Stack, Backend & QA collaborations."
