@@ -67,12 +67,6 @@
   </tr>
 </table>
 
-<div align="center">
-
-[![Portfolio repo](https://github-readme-stats.vercel.app/api/pin/?username=pramilacz&repo=Pramila_Chamuditha_Portfolio&theme=tokyonight&hide_border=true)](https://github.com/pramilacz/Pramila_Chamuditha_Portfolio)
-
-</div>
-
 ---
 
 ## 🧰 Tech Stack
